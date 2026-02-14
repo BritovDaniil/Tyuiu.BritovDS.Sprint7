@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AppOptBase.Lib/AppOptBase.Lib.csproj" Id="2383857c-6f0d-4397-8c0b-a1c3c0f005da" />
+  <Project Path="AppOptBase.Test/AppOptBase.Test.csproj" Id="29869278-84fd-467b-b902-cebabf6045f8" />
+  <Project Path="AppOptBase/AppOptBase.csproj" Id="a432d954-8bc5-4b29-b570-897509a3d0cc" />
+</Solution>
